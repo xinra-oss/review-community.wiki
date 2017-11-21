@@ -1,1 +1,2 @@
 * switch between markets
+* stores
